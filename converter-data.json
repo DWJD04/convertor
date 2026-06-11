@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "type": "currency",
+    "base": "USD",
+    "lastUpdated": "2023-10-27T10:00:00Z"
+  },
+  "units": [
+    {
+      "id": "usd",
+      "code": "USD",
+      "name": "United States Dollar",
+      "symbol": "$",
+      "rate": 1.0
+    },
+    {
+      "id": "eur",
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "rate": 0.92
+    },
+    {
+      "id": "gbp",
+      "code": "GBP",
+      "name": "British Pound",
+      "symbol": "£",
+      "rate": 0.81
+    },
+    {
+      "id": "jpy",
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "symbol": "¥",
+      "rate": 149.50
+    }
+  ]
+}
